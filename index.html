@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Station — Weather Reading</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Space+Mono:wght@400;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <main class="station">
+    <div class="eyebrow">ATMOSPHERIC READING</div>
+    <h1>Station</h1>
+
+    <form class="search" id="searchForm">
+      <input id="cityInput" type="text" placeholder="Enter a city…" autocomplete="off" />
+      <button id="searchBtn" type="submit">Read</button>
+    </form>
+
+    <div id="result">
+      <p class="hint">Type a city and press Read to take a measurement.</p>
+    </div>
+
+    <div class="recents" id="recents"></div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>s
